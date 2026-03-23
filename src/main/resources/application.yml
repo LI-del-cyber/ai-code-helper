@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ai-code-helper
+server:
+  port: 8081
+  servlet:
+    context-path: /api
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        model-name: qwen-turbo
+        api-key:
+      embedding-model:
+        model-name: text-embedding-v4
+        api-key:
+bigmodel:
+  api-key:dc8f8626442a4d45a1fbad017f76a2e4.O4ZZp1RREGpYx3sp
